@@ -1,2 +1,2 @@
 # Painel FX - lista de liberados (gerada pelo painel). Nao edite a mao.
-f2d453876cf20e3bfb37d971222eaf0c:fd55035ea5aa70f33f030134:7509727c33f4d9f70ec5e1f6a259b79b15a0b53b3a4b9e1e5a3964929b362e19
+f2d453876cf20e3bfb37d971222eaf0c:5badae67491163fbce75c87d:66517181ff6515a2d92f611c6cb3a6437ebcdc3f995b5b631ade3dd6d1bbc270
